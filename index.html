@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vehicle Math</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚂</text></svg>">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-title" content="Vehicle Math">
+<meta name="theme-color" content="#cdeeff">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="app"></main>
+
+<dialog id="settings">
+  <form method="dialog">
+    <h2>For grown-ups</h2>
+    <div id="level-settings"></div>
+    <label class="check"><input type="checkbox" id="voice"> Spoken voice</label>
+    <p class="note">Levels go up after 4 or 5 right first tries in a round of 5, and ease back after 0 or 1.</p>
+    <div class="dialog-buttons">
+      <button type="button" id="reset" class="plain">Erase progress</button>
+      <button class="primary small">Done</button>
+    </div>
+  </form>
+</dialog>
+
+<!-- Plain scripts, in order, so the app also works by double-clicking this file. -->
+<script src="js/skills.js"></script>
+<script src="js/core.js"></script>
+<script src="js/games/train.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
